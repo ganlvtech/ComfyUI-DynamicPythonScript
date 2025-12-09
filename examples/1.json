@@ -1,0 +1,805 @@
+{
+  "id": "30ff1402-5f0a-4dbc-ba75-8250ae204c7e",
+  "revision": 0,
+  "last_node_id": 49,
+  "last_link_id": 17,
+  "nodes": [
+    {
+      "id": 33,
+      "type": "DynamicPythonScriptGetResult",
+      "pos": [
+        1128.1171837266195,
+        632.5631046604927
+      ],
+      "size": [
+        300,
+        58
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "args",
+          "type": "DYNAMIC_PYTHON_SCRIPT_RESULTS",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            8,
+            12
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DynamicPythonScriptGetResult"
+      },
+      "widgets_values": [
+        1
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 46,
+      "type": "PreviewAny",
+      "pos": [
+        1503.1437418837643,
+        601.5439246622147
+      ],
+      "size": [
+        300,
+        194
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 8
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 45,
+      "type": "PreviewAny",
+      "pos": [
+        759.2117558015779,
+        743.4006656465945
+      ],
+      "size": [
+        300,
+        88
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 10
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 44,
+      "type": "PreviewAny",
+      "pos": [
+        759.2117558015769,
+        898.7242618756737
+      ],
+      "size": [
+        300,
+        88
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 11
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 47,
+      "type": "PreviewImage",
+      "pos": [
+        1503.1437418837643,
+        875.5439246622158
+      ],
+      "size": [
+        308.7433317019604,
+        326.05432260772204
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 12
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "widgets_values": [],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 43,
+      "type": "PreviewAny",
+      "pos": [
+        1127.2060829575769,
+        206.87919418701063
+      ],
+      "size": [
+        300,
+        88
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 6
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 41,
+      "type": "PreviewAny",
+      "pos": [
+        1501.0622604587961,
+        275.6698683900611
+      ],
+      "size": [
+        300,
+        88
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 4
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 49,
+      "type": "PreviewAny",
+      "pos": [
+        1131.0755819733033,
+        930.8992763411286
+      ],
+      "size": [
+        300,
+        88
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 14
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 48,
+      "type": "PreviewAny",
+      "pos": [
+        1128.6050438664006,
+        768.1643485133643
+      ],
+      "size": [
+        300,
+        88
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 13
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 42,
+      "type": "PreviewAny",
+      "pos": [
+        1504.531311471379,
+        439.50687377923975
+      ],
+      "size": [
+        300,
+        88
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 5
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 11,
+      "type": "DynamicPythonScriptCompile",
+      "pos": [
+        13.445983084610521,
+        206.05786516746645
+      ],
+      "size": [
+        665.551740291781,
+        379.33420446317007
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "compiled_namespace",
+          "type": "DYNAMIC_PYTHON_SCRIPT",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DynamicPythonScriptCompile"
+      },
+      "widgets_values": [
+        "from PIL import Image, ImageDraw\nimport torch\nimport numpy as np\n\n\nstate = 1\n\n\ndef main(arg0, key0=None):\n    global state\n    state += 1\n    img = example_pil_image()\n    img_tensor = (torch.tensor(np.array(img), dtype=torch.float32) / 255.0)\n    img_tensor = img_tensor.unsqueeze(0)\n    return (f\"Hello, world! arg0={arg0:06d} key0={key0.upper()} state={state}\", img_tensor,)\n\n\ndef example_pil_image():\n    img = Image.new('RGB', (512, 512), color='white')\n    draw = ImageDraw.Draw(img)\n    draw.polygon([(256, 0), (256, 256), (384, 256)], fill='pink', outline='red')\n    return img\n",
+        0,
+        "fixed"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 32,
+      "type": "DynamicPythonScriptGetResult",
+      "pos": [
+        1128.1171837266195,
+        494.5631046604926
+      ],
+      "size": [
+        300,
+        58
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "args",
+          "type": "DYNAMIC_PYTHON_SCRIPT_RESULTS",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DynamicPythonScriptGetResult"
+      },
+      "widgets_values": [
+        0
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 12,
+      "type": "DynamicPythonScriptAddMultipleArgs",
+      "pos": [
+        374.67685684521217,
+        661.5294325134414
+      ],
+      "size": [
+        305.267578125,
+        422
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "arg0",
+          "shape": 7,
+          "type": "*",
+          "link": 9
+        },
+        {
+          "name": "arg1",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "arg2",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "arg3",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "arg4",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "value0",
+          "shape": 7,
+          "type": "*",
+          "link": 17
+        },
+        {
+          "name": "value1",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "value2",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "value3",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "value4",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "args",
+          "shape": 7,
+          "type": "DYNAMIC_PYTHON_SCRIPT_ARGS",
+          "link": null
+        },
+        {
+          "name": "kwargs",
+          "shape": 7,
+          "type": "DYNAMIC_PYTHON_SCRIPT_KWARGS",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "DYNAMIC_PYTHON_SCRIPT_ARGS",
+          "type": "DYNAMIC_PYTHON_SCRIPT_ARGS",
+          "links": [
+            15,
+            10
+          ]
+        },
+        {
+          "name": "DYNAMIC_PYTHON_SCRIPT_KWARGS",
+          "type": "DYNAMIC_PYTHON_SCRIPT_KWARGS",
+          "links": [
+            16,
+            11
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DynamicPythonScriptAddMultipleArgs"
+      },
+      "widgets_values": [
+        1,
+        1,
+        "key0",
+        "key1",
+        "key2",
+        "key3",
+        "key4"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 1,
+      "type": "PrimitiveInt",
+      "pos": [
+        10,
+        659.3333129882812
+      ],
+      "size": [
+        300,
+        82
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            9
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveInt"
+      },
+      "widgets_values": [
+        123,
+        "fixed"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 2,
+      "type": "PrimitiveString",
+      "pos": [
+        10,
+        821.3333129882812
+      ],
+      "size": [
+        300,
+        58
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            17
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveString"
+      },
+      "widgets_values": [
+        "abc"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 31,
+      "type": "DynamicPythonScriptGetResultLength",
+      "pos": [
+        1128.1171837266195,
+        388.5631046604929
+      ],
+      "size": [
+        300,
+        26
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "args",
+          "type": "DYNAMIC_PYTHON_SCRIPT_RESULTS",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DynamicPythonScriptGetResultLength"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 21,
+      "type": "DynamicPythonScriptExecute",
+      "pos": [
+        755.4833613803409,
+        494.81050639758377
+      ],
+      "size": [
+        300,
+        170
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "compiled_namespace",
+          "type": "DYNAMIC_PYTHON_SCRIPT",
+          "link": 1
+        },
+        {
+          "name": "args",
+          "shape": 7,
+          "type": "DYNAMIC_PYTHON_SCRIPT_ARGS",
+          "link": 15
+        },
+        {
+          "name": "kwargs",
+          "shape": 7,
+          "type": "DYNAMIC_PYTHON_SCRIPT_KWARGS",
+          "link": 16
+        }
+      ],
+      "outputs": [
+        {
+          "name": "results",
+          "type": "DYNAMIC_PYTHON_SCRIPT_RESULTS",
+          "links": [
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "name": "error_message",
+          "type": "STRING",
+          "links": [
+            13
+          ]
+        },
+        {
+          "name": "stack_trace",
+          "type": "STRING",
+          "links": [
+            14
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DynamicPythonScriptExecute"
+      },
+      "widgets_values": [
+        "main",
+        true,
+        0,
+        "randomize"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    }
+  ],
+  "links": [
+    [
+      1,
+      11,
+      0,
+      21,
+      0,
+      "DYNAMIC_PYTHON_SCRIPT"
+    ],
+    [
+      2,
+      21,
+      0,
+      32,
+      0,
+      "DYNAMIC_PYTHON_SCRIPT_RESULTS"
+    ],
+    [
+      3,
+      21,
+      0,
+      31,
+      0,
+      "DYNAMIC_PYTHON_SCRIPT_RESULTS"
+    ],
+    [
+      4,
+      31,
+      0,
+      41,
+      0,
+      "*"
+    ],
+    [
+      5,
+      32,
+      0,
+      42,
+      0,
+      "*"
+    ],
+    [
+      6,
+      21,
+      0,
+      43,
+      0,
+      "*"
+    ],
+    [
+      7,
+      21,
+      0,
+      33,
+      0,
+      "DYNAMIC_PYTHON_SCRIPT_RESULTS"
+    ],
+    [
+      8,
+      33,
+      0,
+      46,
+      0,
+      "*"
+    ],
+    [
+      9,
+      1,
+      0,
+      12,
+      0,
+      "*"
+    ],
+    [
+      10,
+      12,
+      0,
+      45,
+      0,
+      "*"
+    ],
+    [
+      11,
+      12,
+      1,
+      44,
+      0,
+      "*"
+    ],
+    [
+      12,
+      33,
+      0,
+      47,
+      0,
+      "IMAGE"
+    ],
+    [
+      13,
+      21,
+      1,
+      48,
+      0,
+      "*"
+    ],
+    [
+      14,
+      21,
+      2,
+      49,
+      0,
+      "*"
+    ],
+    [
+      15,
+      12,
+      0,
+      21,
+      1,
+      "DYNAMIC_PYTHON_SCRIPT_ARGS"
+    ],
+    [
+      16,
+      12,
+      1,
+      21,
+      2,
+      "DYNAMIC_PYTHON_SCRIPT_KWARGS"
+    ],
+    [
+      17,
+      2,
+      0,
+      12,
+      5,
+      "*"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
